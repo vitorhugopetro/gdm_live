@@ -6,6 +6,7 @@ import {
   Info,
   Music,
   Mail,
+  Mic,
   Smartphone,
   Tv2,
   Shield,
@@ -31,6 +32,7 @@ export default function Header({ isTVMode = false, onToggleTVMode, onToggleHelp 
   const navItems = [
     { to: '/', label: 'Início', icon: Home, isAction: false },
     { to: '/programacao', label: 'Programação', icon: Calendar, isAction: false },
+    { to: '/podcasts', label: 'Podcasts', icon: Mic, isAction: false },
     { to: '/sobre', label: 'Sobre a GDM', icon: Info, isAction: false },
     { to: '#pedidos', label: 'Pedidos', icon: Music, isAction: true },
     { to: '/comunidade', label: 'Contato & Apoio', icon: Mail, isAction: false },
