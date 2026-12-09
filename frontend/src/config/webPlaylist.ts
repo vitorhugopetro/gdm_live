@@ -1,6 +1,6 @@
 // AUTO-GERADO por tools/upload_all_music.js
-// 2026-11-01T17:13:17.512Z
-// Total de faixas: 402
+// 2026-12-09T18:42:57.435357Z
+// Total de faixas: 437
 
 export interface WebTrack {
   id: string;
@@ -181,11 +181,27 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "ate-o-ultimo-suspiro.mp3",
+    "title": "ATÉ O ÚLTIMO SUSPIRO",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/ate-o-ultimo-suspiro.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "ainda-assim-eu-confiarei-cantico-de-habacuque-3_17-19.mp3",
     "title": "Ainda Assim Eu Confiarei ( Cantico de Habacuque 3 17-19)",
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/ainda-assim-eu-confiarei-cantico-de-habacuque-3_17-19.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "ainda-assim-eu-confiarei.mp3",
+    "title": "Ainda Assim Eu Confiarei",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/ainda-assim-eu-confiarei.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -717,6 +733,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "deus-tu-es-santo-virtuosic-vocals.mp3",
+    "title": "Deus Tu És Santo (Virtuosic Vocals)",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/deus-tu-es-santo-virtuosic-vocals.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "deus-vem-julgar-v2.mp3",
     "title": "Deus Vem Julgar",
     "artist": "Graça Digital (GDM)",
@@ -738,6 +762,30 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/do-outro-lado-do-abismo-lucas-16_19-31.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "do-outro-lado-do-abismo.mp3",
+    "title": "Do Outro Lado do Abismo",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/do-outro-lado-do-abismo.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "de-a-gloria-a-jesus-v1.mp3",
+    "title": "Dê a Glória a Jesus",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/de-a-gloria-a-jesus-v1.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "de-a-gloria-a-jesus-v2.mp3",
+    "title": "Dê a Glória a Jesus",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/de-a-gloria-a-jesus-v2.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -997,6 +1045,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "faixa-12-jehova-sabaoth-v1-130.mp3",
+    "title": "Faixa 12 Jehová Sabaoth",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-12-jehova-sabaoth-v1-130.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-12-jehova-sabaoth-v2-131.mp3",
+    "title": "Faixa 12 Jehová Sabaoth",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-12-jehova-sabaoth-v2-131.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "faixa-13-jehova-rohi.mp3",
     "title": "Faixa 13 Jehová Rohi",
     "artist": "Graça Digital (GDM)",
@@ -1018,6 +1082,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/faixa-15-jehova-shammah.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-15-jehova-shammah-135.mp3",
+    "title": "Faixa 15 Jehová Shammah",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-15-jehova-shammah-135.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1069,6 +1141,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "faixa-5-adonai-142.mp3",
+    "title": "Faixa 5 Adonai",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-5-adonai-142.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "faixa-6_-el-olam.mp3",
     "title": "Faixa 6 El Olam",
     "artist": "Graça Digital (GDM)",
@@ -1082,6 +1162,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/faixa-7-el-roi.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-7-el-roi-145.mp3",
+    "title": "Faixa 7 El Roi",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-7-el-roi-145.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1101,6 +1189,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "faixa-8-jehova-jireh-v1-148.mp3",
+    "title": "Faixa 8 Jehová Jireh",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-8-jehova-jireh-v1-148.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-8-jehova-jireh-v2-149.mp3",
+    "title": "Faixa 8 Jehová Jireh",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-8-jehova-jireh-v2-149.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "faixa-9-jehova-nissi-v1.mp3",
     "title": "Faixa 9 Jehová Nissi",
     "artist": "Graça Digital (GDM)",
@@ -1114,6 +1218,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/faixa-9-jehova-nissi-v2.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-9-jehova-nissi-v1-152.mp3",
+    "title": "Faixa 9 Jehová Nissi",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-9-jehova-nissi-v1-152.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "faixa-9-jehova-nissi-v2-153.mp3",
+    "title": "Faixa 9 Jehová Nissi",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/faixa-9-jehova-nissi-v2-153.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1178,6 +1298,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/fogo-do-espirito-bonus.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "fogo-do-espirito-bonus-162.mp3",
+    "title": "Fogo do Espírito (bonus)",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/fogo-do-espirito-bonus-162.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1253,6 +1381,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "fruto-do-ceu.mp3",
+    "title": "Fruto do Céu",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/fruto-do-ceu.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "gigantes-caem-1-samuel-17.mp3",
     "title": "Gigantes Caem - 1 Samuel 17",
     "artist": "Graça Digital (GDM)",
@@ -1309,6 +1445,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "gloria-nas-alturas.mp3",
+    "title": "Glória nas Alturas",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/gloria-nas-alturas.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "graca-em-meu-lar-v1.mp3",
     "title": "Graça em Meu Lar",
     "artist": "Graça Digital (GDM)",
@@ -1330,6 +1474,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/grilhoes-ao-chao-atos-16.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "grilhoes-ao-chao-atos-16-184.mp3",
+    "title": "Grilhões ao Chão - Atos 16",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/grilhoes-ao-chao-atos-16-184.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1434,6 +1586,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/inabalavel-v4.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "jehova-shalom-v1.mp3",
+    "title": "Jehová Shalom",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/jehova-shalom-v1.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "jehova-shalom-v2.mp3",
+    "title": "Jehová Shalom",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/jehova-shalom-v2.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -1565,6 +1733,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "luz-que-nos-guia.mp3",
+    "title": "Luz que Nos Guia",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/luz-que-nos-guia.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "lampadas-acesas-mateus-25_1-13-musica-1.mp3",
     "title": "LÂMPADAS ACESAS Mateus 25 1–13 musica 1",
     "artist": "Graça Digital (GDM)",
@@ -1658,6 +1834,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/minha-alma-canta-v2.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "minha-alma-canta-v2-229.mp3",
+    "title": "Minha Alma Canta",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/minha-alma-canta-v2-229.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -2045,6 +2229,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "o-dia-da-angustia-salmo-20-278.mp3",
+    "title": "O Dia da Angústia Salmo 20",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/o-dia-da-angustia-salmo-20-278.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "o-grande-tribunal-v2.mp3",
     "title": "O GRANDE TRIBUNAL",
     "artist": "Graça Digital (GDM)",
@@ -2413,6 +2605,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "quando-a-graca-me-encontrou_5627.mp3",
+    "title": "QUANDO A GRAÇA ME ENCONTROU 5627",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/quando-a-graca-me-encontrou_5627.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "quando-ele-vier-mateus-25_31-34-musica-1.mp3",
     "title": "QUANDO ELE VIER Mateus 25 31-34 musica 1",
     "artist": "Graça Digital (GDM)",
@@ -2525,6 +2725,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "rasguem-o-coracao-joel-2-12-32-versao-1-340.mp3",
+    "title": "Rasguem o Coração Joel 2-12-32 versão 1",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/rasguem-o-coracao-joel-2-12-32-versao-1-340.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "rasguem-o-coracao-joel-2-12-32-versao-2-341.mp3",
+    "title": "Rasguem o Coração Joel 2-12-32 versão 2",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/rasguem-o-coracao-joel-2-12-32-versao-2-341.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "redefine-minha-historia.mp3",
     "title": "Redefine Minha História",
     "artist": "Graça Digital (GDM)",
@@ -2554,6 +2770,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/rei-da-gloria-salmo-24-v2.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "rei-da-gloria-salmo-24-v1-346.mp3",
+    "title": "Rei da Glória Salmo 24",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/rei-da-gloria-salmo-24-v1-346.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "rei-da-gloria-salmo-24-v2-347.mp3",
+    "title": "Rei da Glória Salmo 24",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/rei-da-gloria-salmo-24-v2-347.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -2666,6 +2898,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
     "url": "/audio/salmo-143-caminho-da-luz-v2.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "salmo-143-caminho-da-luz-v1-362.mp3",
+    "title": "Salmo 143 Caminho da Luz",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/salmo-143-caminho-da-luz-v1-362.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "salmo-143-caminho-da-luz-v2-363.mp3",
+    "title": "Salmo 143 Caminho da Luz",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/salmo-143-caminho-da-luz-v2-363.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
@@ -2925,6 +3173,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "teu-amor-me-encontrou-396.mp3",
+    "title": "Teu Amor Me Encontrou",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/teu-amor-me-encontrou-396.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "teu-reino-e-eterno-salmo-145.mp3",
     "title": "Teu Reino é Eterno - Salmo 145",
     "artist": "Graça Digital (GDM)",
@@ -3045,6 +3301,22 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "vale-de-ossos-v1.mp3",
+    "title": "VALE DE OSSOS",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/vale-de-ossos-v1.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
+    "id": "vale-de-ossos-v2.mp3",
+    "title": "VALE DE OSSOS",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/vale-de-ossos-v2.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "vem-senhor-jesus.mp3",
     "title": "VEM, SENHOR JESUS",
     "artist": "Graça Digital (GDM)",
@@ -3141,6 +3413,14 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
+    "id": "viver-na-luz-1-joao-426.mp3",
+    "title": "Viver na Luz -1ª Joao",
+    "artist": "Graça Digital (GDM)",
+    "album": "GDM Live Radio",
+    "url": "/audio/viver-na-luz-1-joao-426.mp3",
+    "coverUrl": "/images/player-album-art.jpg"
+  },
+  {
     "id": "volta-ao-primeiro-amor-v1.mp3",
     "title": "Volta ao Primeiro Amor",
     "artist": "Graça Digital (GDM)",
@@ -3189,11 +3469,11 @@ export const GDM_WEB_PLAYLIST: WebTrack[] = [
     "coverUrl": "/images/player-album-art.jpg"
   },
   {
-    "id": "a-sombra-do-onipotente-v1-398.mp3",
+    "id": "a-sombra-do-onipotente-v1-433.mp3",
     "title": "À Sombra do Onipotente",
     "artist": "Graça Digital (GDM)",
     "album": "GDM Live Radio",
-    "url": "/audio/a-sombra-do-onipotente-v1-398.mp3",
+    "url": "/audio/a-sombra-do-onipotente-v1-433.mp3",
     "coverUrl": "/images/player-album-art.jpg"
   },
   {

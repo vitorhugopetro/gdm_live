@@ -8,7 +8,7 @@ import RecentlyPlayed from '@/components/History/RecentlyPlayed';
 import { ContributionCard } from '@/components/Common/ContributionCard';
 import { SEO } from '@/components/Common/SEO';
 import { Link } from 'react-router-dom';
-import { Clock } from 'lucide-react';
+import { Clock, Mic } from 'lucide-react';
 
 interface LayoutContext {
   isImmersive?: boolean;
@@ -38,6 +38,28 @@ export default function HomePage() {
 
       {/* 5. Palavra Diária */}
       <DailyVerseCard />
+
+      {/* 5b. Podcasts — A Palavra de Deus todos os dias */}
+      <section aria-labelledby="podcasts-heading" className="space-y-4">
+        <div className="flex items-center justify-between pb-2 border-b border-[#1C223A]">
+          <div className="flex items-center gap-2">
+            <Mic className="w-5 h-5 text-[#FFC928]" />
+            <h2 id="podcasts-heading" className="text-lg sm:text-xl font-bold text-white tracking-tight">
+              Podcasts — A Palavra de Deus todos os dias
+            </h2>
+          </div>
+          <Link
+            to="/podcasts"
+            className="text-xs text-[#9B4DFF] hover:text-white transition-colors font-bold"
+          >
+            Ouvir os podcasts →
+          </Link>
+        </div>
+        <p className="text-sm text-[#C9C9D4]">
+          GDM Cast ao meio-dia, Palavra da Manhã às 7h, Série Salvação às 13h,
+          vídeo de oração às 15h e versículos às 18h e à meia-noite.
+        </p>
+      </section>
 
       {/* 6. Contribua com a GDM Live Radio */}
       <ContributionCard />
